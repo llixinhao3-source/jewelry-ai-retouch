@@ -1,6 +1,37 @@
 ![Retouch Lab](cover.svg)
 
-# 通用配对图像色彩校正 · RGB LoRA Lab
+# 条件扩散精修实验 · Residual Diffusion
+
+**业务问题**　棚拍亮度不均时，整体平均误差下降，商品轮廓是否也更接近目标？[验收要求与数据分组](business/studio.json) 独立于 [模型实现](diffusion.py)。
+
+### 训练和对照
+
+在本目录执行以下命令，会覆盖同名实验输出。环境为 Python 3.12、PyTorch 2.8 CPU。
+
+```sh
+python -m pip install -r requirements.txt
+python adapter.py
+python diffusion.py
+```
+
+先用 12 张自制图训练微型卷积去噪器 300 步，以原图为条件预测干净残差。冻结底模，用 8 张偏色和光照变化样本训练输出层 rank 2 LoRA，54 个可训练参数，180 步。推理使用固定种子和 16 步确定性反向更新。自有图对可用 python diffusion.py --data data，目录同下方 RGB 实验，最短边至少 32 像素，底模预训练仍用合成图。
+
+| 三张独立合成测试图的均值 | 输入 | 底模 | 适配后 |
+| --- | ---: | ---: | ---: |
+| RGB MAE | 0.11270 | 0.06187 | 0.01365 |
+| 水平相邻像素色差大于 0.05 处的 MAE | 0.08035 | 0.04470 | 0.01602 |
+
+[逐图数据](diffusion-results.json) · panel-0.png 至 panel-2.png 依次展示输入、底模、适配、目标。只测 96 × 96 合成图，边缘指标无法验证刻印、链节和镶爪。权重只适配本模型，无法直接用于 SDXL 或 FLUX。
+
+### ComfyUI 服务实测
+
+将本目录作为一个包放入 ComfyUI/custom_nodes，训练后将 sample.png 复制到 ComfyUI/input，重启本机服务。在本项目目录运行 `python verify_service.py 8188`，端口按实际设置。脚本会提交两个真实生成任务。
+
+[扩散工作流](diffusion-workflow.json) · [服务回执摘要](service-results.json) · [验证脚本](verify_service.py)
+
+本地 ComfyUI 0.3.76 CPU 测试通过 LoadImage → 自定义节点 → SaveImage，查询 history 后取回 PNG，两个工作流相对直接推理的最大通道误差均小于 1 个 8 位灰阶。扩散节点限制每批总像素不超过 1024²。
+
+## 通用配对图像色彩校正 · RGB LoRA Lab
 
 [训练代码](adapter.py) · [实测记录](metrics.json) · [ComfyUI API 工作流](workflow.json)
 
@@ -20,7 +51,7 @@ python3 check.py
 
 ### ComfyUI
 
-把仓库放到 custom_nodes 下，在仓库目录训练后重启 ComfyUI。将自己的 sample.png 放入 input。workflow.json 是 API 格式，可在本机用以下命令排队。check.py 验证连线和节点推理，完整服务需另测。
+把仓库放到 custom_nodes 下，在仓库目录训练后重启 ComfyUI。将自己的 sample.png 放入 input。workflow.json 是 API 格式，可在本机用以下命令排队。check.py 验证连线和节点推理，服务验证见上方实测记录。
 
 ```sh
 python3 -c 'import json; print(json.dumps({"prompt":json.load(open("workflow.json"))}))' | curl -H 'Content-Type: application/json' --data-binary @- http://127.0.0.1:8188/prompt

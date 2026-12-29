@@ -1,0 +1,5 @@
+{
+  "1": {"class_type":"LoadImage","inputs":{"image":"sample.png"}},
+  "2": {"class_type":"PortfolioResidualDiffusion","inputs":{"image":["1",0]}},
+  "3": {"class_type":"SaveImage","inputs":{"images":["2",0],"filename_prefix":"ResidualStudy"}}
+}

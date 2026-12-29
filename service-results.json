@@ -1,0 +1,22 @@
+[
+  {
+    "graph": "workflow.json",
+    "status": "success",
+    "shape": [
+      96,
+      96,
+      3
+    ],
+    "max_pixel_error": 0.9977569580078125
+  },
+  {
+    "graph": "diffusion-workflow.json",
+    "status": "success",
+    "shape": [
+      96,
+      96,
+      3
+    ],
+    "max_pixel_error": 0.9999008178710938
+  }
+]
