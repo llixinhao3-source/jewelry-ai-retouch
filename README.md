@@ -1,6 +1,34 @@
 ![Retouch Lab](cover.svg)
 
-# 白底精修实验室 · Retouch Lab
+# 通用配对图像色彩校正 · RGB LoRA Lab
+
+[训练代码](adapter.py) · [实测记录](metrics.json) · [ComfyUI API 工作流](workflow.json)
+
+冻结 RGB 恒等矩阵，只训练低秩增量 BA。每个像素共享同一变换，可用于商品图、插画及扫描件的全局色偏实验。不学习纹理或几何，权重仅适用于本仓库节点，无法加载到 SDXL 或 Flux。
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 adapter.py
+python3 check.py
+```
+
+固定 seed 42，rank 2，180 步，6 张合成训练图与 3 张独立测试图。按图计算 [0,1] RGB 平均绝对误差后等权平均，原图 **0.10368**，校正后 **0.00335**。测试图与训练图施加相同通道衰减，指标包含背景。首张测试图的输入、输出、目标保存为 comparison.png。真实商品仍需核对高光、刻印和颜色。
+
+### 换成自己的数据
+
+准备 data/train/input、data/train/target、data/test/input、data/test/target，放入同名、等尺寸、对齐且获授权的 RGB PNG。按商品分组隔离训练与测试。运行 `python3 adapter.py --data data --rank 1`，再对照 rank 2。每轮先备份输出，训练会覆盖本目录的权重与对照图。小规模内存训练。
+
+### ComfyUI
+
+把仓库放到 custom_nodes 下，在仓库目录训练后重启 ComfyUI。将自己的 sample.png 放入 input。workflow.json 是 API 格式，可在本机用以下命令排队。check.py 验证连线和节点推理，完整服务需另测。
+
+```sh
+python3 -c 'import json; print(json.dumps({"prompt":json.load(open("workflow.json"))}))' | curl -H 'Content-Type: application/json' --data-binary @- http://127.0.0.1:8188/prompt
+```
+
+---
+
+## 原版网页演示
 
 调节白底阈值，比较商品边缘和高光。保护区内的像素保持原值。
 

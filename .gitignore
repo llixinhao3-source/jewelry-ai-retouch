@@ -1,0 +1,4 @@
+*.safetensors
+*.png
+data/
+__pycache__/
