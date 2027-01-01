@@ -5,6 +5,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 from inspect_pair import compare, POLICY
+from structure import measure
 
 
 def inspect(reference, candidate):
@@ -21,6 +22,9 @@ def inspect(reference, candidate):
     a, x = decode(reference)
     b, y = decode(candidate)
     result = compare(x, y)
+    result["structure"] = measure(x, y)
+    if result["state"] == "no_alert" and result["structure"]["flagged"]:
+        result["state"] = "structure_change"
     return dict(reference=a, asset=b, **result)
 
 
