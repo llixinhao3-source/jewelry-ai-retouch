@@ -1,0 +1,1 @@
+{"ratio":0.72,"min_inliers":10,"min_inlier_fraction":0.6,"min_span":0.32,"min_coverage":0.80,"max_angle":12,"max_scale_error":0.12,"max_residual":1.2,"min_defect_area":9,"pixel_delta":42}
