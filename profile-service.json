@@ -1,0 +1,32 @@
+[
+  {
+    "profile": "document",
+    "enabled": false,
+    "max_channel_error": 0.0
+  },
+  {
+    "profile": "document",
+    "enabled": true,
+    "max_channel_error": 0.9998970031738281
+  },
+  {
+    "profile": "component",
+    "enabled": false,
+    "max_channel_error": 0.0
+  },
+  {
+    "profile": "component",
+    "enabled": true,
+    "max_channel_error": 0.99993896484375
+  },
+  {
+    "profile": "chart",
+    "enabled": false,
+    "max_channel_error": 0.0
+  },
+  {
+    "profile": "chart",
+    "enabled": true,
+    "max_channel_error": 0.9999237060546875
+  }
+]
