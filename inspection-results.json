@@ -1,0 +1,155 @@
+[
+ {
+  "size": 0,
+  "point": [
+   0,
+   0
+  ],
+  "state": "no_alert",
+  "located": false
+ },
+ {
+  "size": 2,
+  "point": [
+   0,
+   0
+  ],
+  "state": "no_alert",
+  "located": false
+ },
+ {
+  "size": 2,
+  "point": [
+   126,
+   126
+  ],
+  "state": "no_alert",
+  "located": false
+ },
+ {
+  "size": 2,
+  "point": [
+   290,
+   193
+  ],
+  "state": "no_alert",
+  "located": false
+ },
+ {
+  "size": 2,
+  "point": [
+   598,
+   398
+  ],
+  "state": "no_alert",
+  "located": false
+ },
+ {
+  "size": 4,
+  "point": [
+   0,
+   0
+  ],
+  "state": "local_change",
+  "located": true
+ },
+ {
+  "size": 4,
+  "point": [
+   126,
+   126
+  ],
+  "state": "local_change",
+  "located": true
+ },
+ {
+  "size": 4,
+  "point": [
+   290,
+   193
+  ],
+  "state": "local_change",
+  "located": true
+ },
+ {
+  "size": 4,
+  "point": [
+   596,
+   396
+  ],
+  "state": "local_change",
+  "located": true
+ },
+ {
+  "size": 8,
+  "point": [
+   0,
+   0
+  ],
+  "state": "local_change",
+  "located": true
+ },
+ {
+  "size": 8,
+  "point": [
+   126,
+   126
+  ],
+  "state": "local_change",
+  "located": true
+ },
+ {
+  "size": 8,
+  "point": [
+   290,
+   193
+  ],
+  "state": "local_change",
+  "located": true
+ },
+ {
+  "size": 8,
+  "point": [
+   592,
+   392
+  ],
+  "state": "local_change",
+  "located": true
+ },
+ {
+  "size": 16,
+  "point": [
+   0,
+   0
+  ],
+  "state": "local_change",
+  "located": true
+ },
+ {
+  "size": 16,
+  "point": [
+   126,
+   126
+  ],
+  "state": "local_change",
+  "located": true
+ },
+ {
+  "size": 16,
+  "point": [
+   290,
+   193
+  ],
+  "state": "local_change",
+  "located": true
+ },
+ {
+  "size": 16,
+  "point": [
+   584,
+   384
+  ],
+  "state": "local_change",
+  "located": true
+ }
+]
