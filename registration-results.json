@@ -1,0 +1,148 @@
+[
+  {
+    "case": "shift",
+    "defect": false,
+    "raw": "global_change",
+    "located": false,
+    "state": "no_alert_in_overlap",
+    "inliers": 567,
+    "matches": 567,
+    "residual": 0.0058,
+    "coverage": 0.9522,
+    "matrix": [
+      [
+        1.0,
+        -0.0,
+        -12.00037
+      ],
+      [
+        0.0,
+        1.0,
+        7.99305
+      ]
+    ],
+    "scale": 1.0,
+    "degrees": 0.0,
+    "count": 0,
+    "regions": []
+  },
+  {
+    "case": "shift",
+    "defect": true,
+    "raw": "global_change",
+    "located": true,
+    "state": "local_review",
+    "inliers": 565,
+    "matches": 565,
+    "residual": 0.0038,
+    "coverage": 0.9522,
+    "matrix": [
+      [
+        1.0,
+        -0.0,
+        -11.9976
+      ],
+      [
+        0.0,
+        1.0,
+        7.99527
+      ]
+    ],
+    "scale": 1.0,
+    "degrees": 0.0,
+    "count": 1,
+    "regions": [
+      {
+        "box": [
+          300,
+          200,
+          314,
+          214
+        ],
+        "area": 196
+      }
+    ]
+  },
+  {
+    "case": "rotate",
+    "defect": false,
+    "raw": "local_change",
+    "located": false,
+    "state": "no_alert_in_overlap",
+    "inliers": 344,
+    "matches": 349,
+    "residual": 0.0834,
+    "coverage": 0.9145,
+    "matrix": [
+      [
+        0.96853,
+        -0.06769,
+        16.48237
+      ],
+      [
+        0.06769,
+        0.96853,
+        -18.36109
+      ]
+    ],
+    "scale": 0.9709,
+    "degrees": 3.998,
+    "count": 0,
+    "regions": []
+  },
+  {
+    "case": "rotate",
+    "defect": true,
+    "raw": "local_change",
+    "located": true,
+    "state": "local_review",
+    "inliers": 343,
+    "matches": 348,
+    "residual": 0.0835,
+    "coverage": 0.9145,
+    "matrix": [
+      [
+        0.96853,
+        -0.06769,
+        16.48276
+      ],
+      [
+        0.06769,
+        0.96853,
+        -18.36175
+      ]
+    ],
+    "scale": 0.9709,
+    "degrees": 3.998,
+    "count": 1,
+    "regions": [
+      {
+        "box": [
+          300,
+          199,
+          315,
+          214
+        ],
+        "area": 209
+      }
+    ]
+  },
+  {
+    "case": "outside",
+    "defect": false,
+    "raw": "global_change",
+    "located": false,
+    "state": "manual_review",
+    "reason": "transform_limit",
+    "regions": []
+  },
+  {
+    "case": "outside",
+    "defect": true,
+    "raw": "global_change",
+    "located": false,
+    "state": "manual_review",
+    "reason": "transform_limit",
+    "regions": []
+  }
+]

@@ -2,6 +2,30 @@
 
 # 视觉校正与迁移评测 · Visual AI Lab
 
+## V18 · 相机移位后，哪些差异仍值得复核？
+
+[自动配准](registration.py)用 SIFT 双向特征匹配和 RANSAC 估计有限的平移、旋转与等比缩放。先检查内点、空间分布、残差和重叠范围，再将两张图对齐到原图坐标。比较只覆盖共同可见区域。输出给出变换矩阵、覆盖率、输入摘要和疑点框。
+
+用一张公开咖啡照片做 6 次受控实验，每种变换分别保留原样或插入 14 × 14 像素黑块。
+
+| 条件 | 无缺陷 | 插入缺陷 |
+| --- | --- | --- |
+| 平移 12、−8 像素 | 未报警 | 定位到黑块 |
+| 旋转 4°，放大 3%，叠加平移 | 未报警 | 定位到黑块 |
+| 旋转 25° | 人工复核 | 人工复核 |
+
+[初版](registration-baseline.json)在旋转样本上多报了 14 个连通像素。将参考图按估计矩阵往返采样，让两图经历相近的插值后，[复测](registration-results.json)不再出现该误报。同一批开发案例用于调试。插值和 1 像素邻域容差可能掩盖细小缺损，未覆盖边缘、反光和细刻字仍需逐处人工检查。对已严格对齐的图片继续用 V17 原像素检查。
+
+```bash
+python -m pip install -r requirements-registration.txt
+python -m unittest test_registration test_pair
+python registration.py original.png candidate.png
+python verify_registration.py ../assets/coffee.png --baseline
+python verify_registration.py ../assets/coffee.png
+```
+
+仅接受相同尺寸的 RGB 或灰度照片。输入为 scikit-image v0.22.0 的 CC0 coffee.png，配套目录由企业平台提供。[适用范围配置](business/registration.json)独立于检测代码。缺少纹理、重叠不足或变换过大时返回 manual_review，不能作为放行依据。
+
 ## V17 · 整图变化很小，指针还是完整的吗？
 
 [成对质检](project_check.py)增加原分辨率的横向、纵向 RGB 边缘检查。按 32 像素网格给出消失、新增边缘数量和最多 12 个优先复核区域。即使全图像素差没有触发旧阈值，局部结构变化也能触发复核。
