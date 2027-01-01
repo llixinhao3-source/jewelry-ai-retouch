@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "document",
+    "enabled": false,
+    "action": "keep",
+    "reason": "disabled",
+    "max_channel_error": 0.0
+  },
+  {
+    "kind": "document",
+    "enabled": true,
+    "action": "document",
+    "reason": "lines",
+    "max_channel_error": 0.9999828338623047
+  },
+  {
+    "kind": "component",
+    "enabled": false,
+    "action": "keep",
+    "reason": "disabled",
+    "max_channel_error": 0.0
+  },
+  {
+    "kind": "component",
+    "enabled": true,
+    "action": "component",
+    "reason": "outline",
+    "max_channel_error": 0.999969482421875
+  },
+  {
+    "kind": "chart",
+    "enabled": false,
+    "action": "keep",
+    "reason": "disabled",
+    "max_channel_error": 0.0
+  },
+  {
+    "kind": "chart",
+    "enabled": true,
+    "action": "review",
+    "reason": "unknown_cast",
+    "max_channel_error": 0.0
+  }
+]

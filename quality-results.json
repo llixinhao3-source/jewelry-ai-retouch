@@ -1,0 +1,974 @@
+[
+ {
+  "seed": 301,
+  "kind": "document",
+  "mode": "cast",
+  "action": "document",
+  "reason": "lines",
+  "before": 0.036568,
+  "after": 0.020702
+ },
+ {
+  "seed": 301,
+  "kind": "document",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 301,
+  "kind": "document",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.700332,
+  "after": 0.700332
+ },
+ {
+  "seed": 301,
+  "kind": "component",
+  "mode": "cast",
+  "action": "component",
+  "reason": "outline",
+  "before": 0.033898,
+  "after": 0.019179
+ },
+ {
+  "seed": 301,
+  "kind": "component",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 301,
+  "kind": "component",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.647207,
+  "after": 0.647207
+ },
+ {
+  "seed": 301,
+  "kind": "chart",
+  "mode": "cast",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.020982,
+  "after": 0.020982
+ },
+ {
+  "seed": 301,
+  "kind": "chart",
+  "mode": "clean",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 301,
+  "kind": "chart",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.446225,
+  "after": 0.446225
+ },
+ {
+  "seed": 302,
+  "kind": "document",
+  "mode": "cast",
+  "action": "document",
+  "reason": "lines",
+  "before": 0.036063,
+  "after": 0.019935
+ },
+ {
+  "seed": 302,
+  "kind": "document",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 302,
+  "kind": "document",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.69512,
+  "after": 0.69512
+ },
+ {
+  "seed": 302,
+  "kind": "component",
+  "mode": "cast",
+  "action": "component",
+  "reason": "outline",
+  "before": 0.02724,
+  "after": 0.016116
+ },
+ {
+  "seed": 302,
+  "kind": "component",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 302,
+  "kind": "component",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.51178,
+  "after": 0.51178
+ },
+ {
+  "seed": 302,
+  "kind": "chart",
+  "mode": "cast",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.021144,
+  "after": 0.021144
+ },
+ {
+  "seed": 302,
+  "kind": "chart",
+  "mode": "clean",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 302,
+  "kind": "chart",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.39951,
+  "after": 0.39951
+ },
+ {
+  "seed": 303,
+  "kind": "document",
+  "mode": "cast",
+  "action": "document",
+  "reason": "lines",
+  "before": 0.03507,
+  "after": 0.017469
+ },
+ {
+  "seed": 303,
+  "kind": "document",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 303,
+  "kind": "document",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.740442,
+  "after": 0.740442
+ },
+ {
+  "seed": 303,
+  "kind": "component",
+  "mode": "cast",
+  "action": "component",
+  "reason": "outline",
+  "before": 0.030499,
+  "after": 0.015484
+ },
+ {
+  "seed": 303,
+  "kind": "component",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 303,
+  "kind": "component",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.625575,
+  "after": 0.625575
+ },
+ {
+  "seed": 303,
+  "kind": "chart",
+  "mode": "cast",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.020906,
+  "after": 0.020906
+ },
+ {
+  "seed": 303,
+  "kind": "chart",
+  "mode": "clean",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 303,
+  "kind": "chart",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.435414,
+  "after": 0.435414
+ },
+ {
+  "seed": 304,
+  "kind": "document",
+  "mode": "cast",
+  "action": "document",
+  "reason": "lines",
+  "before": 0.037116,
+  "after": 0.02063
+ },
+ {
+  "seed": 304,
+  "kind": "document",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 304,
+  "kind": "document",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.711781,
+  "after": 0.711781
+ },
+ {
+  "seed": 304,
+  "kind": "component",
+  "mode": "cast",
+  "action": "component",
+  "reason": "outline",
+  "before": 0.02986,
+  "after": 0.01735
+ },
+ {
+  "seed": 304,
+  "kind": "component",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 304,
+  "kind": "component",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.56448,
+  "after": 0.56448
+ },
+ {
+  "seed": 304,
+  "kind": "chart",
+  "mode": "cast",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.02845,
+  "after": 0.02845
+ },
+ {
+  "seed": 304,
+  "kind": "chart",
+  "mode": "clean",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 304,
+  "kind": "chart",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.551702,
+  "after": 0.551702
+ },
+ {
+  "seed": 305,
+  "kind": "document",
+  "mode": "cast",
+  "action": "document",
+  "reason": "lines",
+  "before": 0.038766,
+  "after": 0.021125
+ },
+ {
+  "seed": 305,
+  "kind": "document",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 305,
+  "kind": "document",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.77091,
+  "after": 0.77091
+ },
+ {
+  "seed": 305,
+  "kind": "component",
+  "mode": "cast",
+  "action": "component",
+  "reason": "outline",
+  "before": 0.030424,
+  "after": 0.017492
+ },
+ {
+  "seed": 305,
+  "kind": "component",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 305,
+  "kind": "component",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.593249,
+  "after": 0.593249
+ },
+ {
+  "seed": 305,
+  "kind": "chart",
+  "mode": "cast",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.021111,
+  "after": 0.021111
+ },
+ {
+  "seed": 305,
+  "kind": "chart",
+  "mode": "clean",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 305,
+  "kind": "chart",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.447796,
+  "after": 0.447796
+ },
+ {
+  "seed": 306,
+  "kind": "document",
+  "mode": "cast",
+  "action": "document",
+  "reason": "lines",
+  "before": 0.038442,
+  "after": 0.021992
+ },
+ {
+  "seed": 306,
+  "kind": "document",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 306,
+  "kind": "document",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.746218,
+  "after": 0.746218
+ },
+ {
+  "seed": 306,
+  "kind": "component",
+  "mode": "cast",
+  "action": "component",
+  "reason": "outline",
+  "before": 0.032613,
+  "after": 0.018628
+ },
+ {
+  "seed": 306,
+  "kind": "component",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 306,
+  "kind": "component",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.627537,
+  "after": 0.627537
+ },
+ {
+  "seed": 306,
+  "kind": "chart",
+  "mode": "cast",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.028011,
+  "after": 0.028011
+ },
+ {
+  "seed": 306,
+  "kind": "chart",
+  "mode": "clean",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 306,
+  "kind": "chart",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.502394,
+  "after": 0.502394
+ },
+ {
+  "seed": 307,
+  "kind": "document",
+  "mode": "cast",
+  "action": "document",
+  "reason": "lines",
+  "before": 0.035261,
+  "after": 0.019668
+ },
+ {
+  "seed": 307,
+  "kind": "document",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 307,
+  "kind": "document",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.678415,
+  "after": 0.678415
+ },
+ {
+  "seed": 307,
+  "kind": "component",
+  "mode": "cast",
+  "action": "component",
+  "reason": "outline",
+  "before": 0.032856,
+  "after": 0.018528
+ },
+ {
+  "seed": 307,
+  "kind": "component",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 307,
+  "kind": "component",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.627545,
+  "after": 0.627545
+ },
+ {
+  "seed": 307,
+  "kind": "chart",
+  "mode": "cast",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.025599,
+  "after": 0.025599
+ },
+ {
+  "seed": 307,
+  "kind": "chart",
+  "mode": "clean",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 307,
+  "kind": "chart",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.538431,
+  "after": 0.538431
+ },
+ {
+  "seed": 308,
+  "kind": "document",
+  "mode": "cast",
+  "action": "document",
+  "reason": "lines",
+  "before": 0.03893,
+  "after": 0.021936
+ },
+ {
+  "seed": 308,
+  "kind": "document",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 308,
+  "kind": "document",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.752115,
+  "after": 0.752115
+ },
+ {
+  "seed": 308,
+  "kind": "component",
+  "mode": "cast",
+  "action": "component",
+  "reason": "outline",
+  "before": 0.032701,
+  "after": 0.018805
+ },
+ {
+  "seed": 308,
+  "kind": "component",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 308,
+  "kind": "component",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.623585,
+  "after": 0.623585
+ },
+ {
+  "seed": 308,
+  "kind": "chart",
+  "mode": "cast",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.019118,
+  "after": 0.019118
+ },
+ {
+  "seed": 308,
+  "kind": "chart",
+  "mode": "clean",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 308,
+  "kind": "chart",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.423,
+  "after": 0.423
+ },
+ {
+  "seed": 309,
+  "kind": "document",
+  "mode": "cast",
+  "action": "document",
+  "reason": "lines",
+  "before": 0.038354,
+  "after": 0.020969
+ },
+ {
+  "seed": 309,
+  "kind": "document",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 309,
+  "kind": "document",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.766888,
+  "after": 0.766888
+ },
+ {
+  "seed": 309,
+  "kind": "component",
+  "mode": "cast",
+  "action": "component",
+  "reason": "outline",
+  "before": 0.031344,
+  "after": 0.017888
+ },
+ {
+  "seed": 309,
+  "kind": "component",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 309,
+  "kind": "component",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.610808,
+  "after": 0.610808
+ },
+ {
+  "seed": 309,
+  "kind": "chart",
+  "mode": "cast",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.023256,
+  "after": 0.023256
+ },
+ {
+  "seed": 309,
+  "kind": "chart",
+  "mode": "clean",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 309,
+  "kind": "chart",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.459226,
+  "after": 0.459226
+ },
+ {
+  "seed": 310,
+  "kind": "document",
+  "mode": "cast",
+  "action": "document",
+  "reason": "lines",
+  "before": 0.035841,
+  "after": 0.020535
+ },
+ {
+  "seed": 310,
+  "kind": "document",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 310,
+  "kind": "document",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.688267,
+  "after": 0.688267
+ },
+ {
+  "seed": 310,
+  "kind": "component",
+  "mode": "cast",
+  "action": "component",
+  "reason": "outline",
+  "before": 0.03178,
+  "after": 0.018211
+ },
+ {
+  "seed": 310,
+  "kind": "component",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 310,
+  "kind": "component",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.60233,
+  "after": 0.60233
+ },
+ {
+  "seed": 310,
+  "kind": "chart",
+  "mode": "cast",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.025944,
+  "after": 0.025944
+ },
+ {
+  "seed": 310,
+  "kind": "chart",
+  "mode": "clean",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 310,
+  "kind": "chart",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.47337,
+  "after": 0.47337
+ },
+ {
+  "seed": 311,
+  "kind": "document",
+  "mode": "cast",
+  "action": "document",
+  "reason": "lines",
+  "before": 0.035767,
+  "after": 0.019818
+ },
+ {
+  "seed": 311,
+  "kind": "document",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 311,
+  "kind": "document",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.688515,
+  "after": 0.688515
+ },
+ {
+  "seed": 311,
+  "kind": "component",
+  "mode": "cast",
+  "action": "component",
+  "reason": "outline",
+  "before": 0.02886,
+  "after": 0.017142
+ },
+ {
+  "seed": 311,
+  "kind": "component",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 311,
+  "kind": "component",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.545873,
+  "after": 0.545873
+ },
+ {
+  "seed": 311,
+  "kind": "chart",
+  "mode": "cast",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.019917,
+  "after": 0.019917
+ },
+ {
+  "seed": 311,
+  "kind": "chart",
+  "mode": "clean",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 311,
+  "kind": "chart",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.402806,
+  "after": 0.402806
+ },
+ {
+  "seed": 312,
+  "kind": "document",
+  "mode": "cast",
+  "action": "document",
+  "reason": "lines",
+  "before": 0.039044,
+  "after": 0.021562
+ },
+ {
+  "seed": 312,
+  "kind": "document",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 312,
+  "kind": "document",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.757038,
+  "after": 0.757038
+ },
+ {
+  "seed": 312,
+  "kind": "component",
+  "mode": "cast",
+  "action": "component",
+  "reason": "outline",
+  "before": 0.038283,
+  "after": 0.021087
+ },
+ {
+  "seed": 312,
+  "kind": "component",
+  "mode": "clean",
+  "action": "keep",
+  "reason": "neutral",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 312,
+  "kind": "component",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.744846,
+  "after": 0.744846
+ },
+ {
+  "seed": 312,
+  "kind": "chart",
+  "mode": "cast",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.02533,
+  "after": 0.02533
+ },
+ {
+  "seed": 312,
+  "kind": "chart",
+  "mode": "clean",
+  "action": "review",
+  "reason": "unknown_cast",
+  "before": 0.0,
+  "after": 0.0
+ },
+ {
+  "seed": 312,
+  "kind": "chart",
+  "mode": "dark",
+  "action": "review",
+  "reason": "contrast",
+  "before": 0.466644,
+  "after": 0.466644
+ }
+]

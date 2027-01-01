@@ -1,0 +1,10 @@
+{
+  "min_contrast": 0.18,
+  "clean_cast": 0.012,
+  "cast_range": [0.07, 0.12],
+  "max_border_variation": 0.005,
+  "min_document_edges": 0.095,
+  "component_edges": [0.018, 0.060],
+  "min_edge_retention": 0.90,
+  "max_pixel_change": 0.18
+}
