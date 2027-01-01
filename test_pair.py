@@ -24,3 +24,20 @@ class PairTests(unittest.TestCase):
         record(db, result, "rework", "color")
         self.assertEqual(len(record(db, result, "accept", "intentional")), 2)
         self.assertFalse(record(db, compare(255 - a, a)))
+
+
+class ProjectPair(unittest.TestCase):
+    def test_bytes(self):
+        import tempfile
+        from pathlib import Path
+        from PIL import Image
+        from project_check import inspect
+
+        with tempfile.TemporaryDirectory() as root:
+            a, b = Path(root) / "a.png", Path(root) / "b.png"
+            Image.new("RGB", (64, 64), "red").save(a)
+            Image.new("RGB", (64, 64), "blue").save(b)
+            self.assertEqual(inspect(a, a)["state"], "no_alert")
+            result = inspect(a, b)
+            self.assertNotEqual(result["asset"], result["reference"])
+            self.assertEqual(result["state"], "global_change")

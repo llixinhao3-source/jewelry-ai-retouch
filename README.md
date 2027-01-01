@@ -2,6 +2,12 @@
 
 # 视觉校正与迁移评测 · Visual AI Lab
 
+## V5 · 企业短片项目联调
+
+[项目质检适配器](project_check.py) 从标准输入读取 reference 和 candidate 两个本地路径。只供可信服务调用。返回两份文件的 SHA-256、成对检查编号、状态和像素差异框。无报警仍需核对授权与文案。
+
+在[企业 Agent](https://github.com/llixinhao3-source/enterprise-ai-agent) 中按联调指南运行完整流程。接口为本地 JSON 进程协议，没有开放网络端口。
+
 ## V4 · 修图后哪里发生了变化，谁来决定返工？
 
 同一角度、像素对齐的原图和交付图进入[局部差异检测](inspect_pair.py)。按[业务规则](business/inspection.json)在原分辨率上滑窗检查，报告高差异区域的前 20 个候选框，坐标为左上闭、右下开。整体偏移单独提示。人工核对后记录通过或返工，变更图片内容、顺序或规则会生成独立记录。SQLite 保存在本地 data 目录，保留每次决定和备注，不含账号认证。
