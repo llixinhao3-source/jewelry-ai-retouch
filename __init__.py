@@ -82,3 +82,25 @@ class CaptureProfile:
 
 
 NODE_CLASS_MAPPINGS["PortfolioCaptureProfile"] = CaptureProfile
+
+
+class AutoQuality:
+    @classmethod
+    def INPUT_TYPES(cls):
+        return {"required": {"image": ("IMAGE",), "enabled": ("BOOLEAN", {"default": False})}}
+
+    RETURN_TYPES = ("IMAGE", "STRING")
+    FUNCTION = "correct"
+    CATEGORY = "image/color"
+
+    def correct(self, image, enabled):
+        from .quality import route
+        result, action, reason = route(image, enabled)
+        return result, action + "/" + reason
+
+    @classmethod
+    def IS_CHANGED(cls, image, enabled):
+        return float("nan") if enabled else "disabled"
+
+
+NODE_CLASS_MAPPINGS["PortfolioAutoQuality"] = AutoQuality
