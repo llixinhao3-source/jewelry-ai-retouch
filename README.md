@@ -2,6 +2,29 @@
 
 # 视觉校正与迁移评测 · Visual AI Lab
 
+## V4 · 修图后哪里发生了变化，谁来决定返工？
+
+同一角度、像素对齐的原图和交付图进入[局部差异检测](inspect_pair.py)。按[业务规则](business/inspection.json)在原分辨率上滑窗检查，报告高差异区域的前 20 个候选框，坐标为左上闭、右下开。整体偏移单独提示。人工核对后记录通过或返工，变更图片内容、顺序或规则会生成独立记录。SQLite 保存在本地 data 目录，保留每次决定和备注，不含账号认证。
+
+```sh
+pip install -r requirements.txt
+python inspect_pair.py original.png delivery.png
+python inspect_pair.py original.png delivery.png --decision rework --note '请核对边缘'
+python -m unittest test_pair
+```
+
+### 实拍底图上的受控检查
+
+[scikit-image v0.22.0](https://github.com/scikit-image/scikit-image/tree/v0.22.0/skimage/data) 的 coffee.png（Rachel Michetti，CC0）与 clock_motion.png（Stefan van der Walt，公有领域）。下载后分别执行 `python inspect_pair.py coffee.png` 和 `python inspect_pair.py clock_motion.png`。仅在内存中对 RGB 高位做翻转，模拟局部强烈变色，不保存改图。
+
+| 人工注入条件 | 结果 |
+|---|---|
+| 两张原图自比 | 0/2 报警 |
+| 2×2 像素 | 0/8 定位，全部漏检 |
+| 4×4、8×8、16×16 像素 | 24/24 定位 |
+
+[咖啡杯明细](inspection-results.json) · [挂钟明细](inspection-clock.json)。这些变化来自两张底图，每种尺寸各测四个位置。当前门槛要求单窗内至少 16 个像素的任意通道差达到 40。低对比变化、细小刻字和真实修图缺陷仍需人工检查。正常调色也可能报警，未报警不能直接判定合格。
+
 ## V3 · 什么情况下应该保留原图？
 
 [自动校正节点](quality-workflow.json)默认关闭。开启后仅处理单张 64×64 RGB 实验图。[业务规则](business/quality.json)检查对比度、上边缘的偏色和纵向边缘密度，选择文档或零件 LoRA。输出若改变过大、丢失边缘或未减轻偏色，就退回原图。色卡没有可靠的中性参照，建议人工判断。节点返回图像与原因码。
